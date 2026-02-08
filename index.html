@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Chat Widget</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Button -->
+  <button class="chat-btn" id="chatBtn">
+    <i class="fa-solid fa-robot"></i>
+  </button>
+
+  <!-- Chat Box -->
+  <div class="chat-box" id="chatBox">
+
+    <!-- Header -->
+    <div class="chat-header">
+      <div class="chat-header-left">
+        <div class="chat-avatar">AI</div>
+        <div>
+          <h4>AI Assistant</h4>
+          <span>Online</span>
+        </div>
+      </div>
+
+      <button class="chat-close" id="closeBtn">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Chat Body -->
+    <div class="chat-body" id="chatBody">
+      <div class="msg bot">
+        👋 Hi! How can I help you today?
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="chat-footer">
+  <button id="micBtn" class="mic-btn">
+    <i class="fa-solid fa-microphone"></i>
+  </button>
+
+  <input type="text" id="userInput" placeholder="Type a message..." />
+
+  <button id="sendBtn" class="send-btn">
+    <i class="fa-solid fa-paper-plane"></i>
+  </button>
+</div>
+
+
+  </div>
+
+  <script src="script.js"></script>
+
+</div>
+
+
+</div>
+
+</body>
+</html>
